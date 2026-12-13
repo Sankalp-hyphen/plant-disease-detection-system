@@ -44,9 +44,3 @@ Plant-Disease-Detection/
 🎯 Objective
 
 To make plant disease identification easier through image processing and deep learning, helping users understand potential plant health problems.
-
-👨‍💻 Developed By
-
-- Shivam Yadav
-- Sankalp Wagh
-- Aryan
