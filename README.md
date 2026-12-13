@@ -44,3 +44,11 @@ Plant-Disease-Detection/
 🎯 Objective
 
 To make plant disease identification easier through image processing and deep learning, helping users understand potential plant health problems.
+
+## 📸 Project Screenshots
+
+![Screenshot 1](imgs/untitled.jpg)
+
+![Screenshot 2](imgs/untitled.jpg2)
+
+![Screenshot 3](imgs/untitled.jpg3)
