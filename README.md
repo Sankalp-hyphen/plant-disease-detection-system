@@ -45,10 +45,13 @@ Plant-Disease-Detection/
 
 To make plant disease identification easier through image processing and deep learning, helping users understand potential plant health problems.
 
-## 📸 Project Screenshots
+## Application Screenshots
 
-![Screenshot 1](imgs/untitled.jpg)
+### Screenshot 1
+![Plant Disease Detection Screenshot 1](./untitled.jpg)
 
-![Screenshot 2](imgs/untitled.jpg2)
+### Screenshot 2
+![Plant Disease Detection Screenshot 2](./untitled.jpg%202.jpg)
 
-![Screenshot 3](imgs/untitled.jpg3)
+### Screenshot 3
+![Plant Disease Detection Screenshot 3](./untitled.jpg%203.jpg)
