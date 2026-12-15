@@ -48,10 +48,10 @@ To make plant disease identification easier through image processing and deep le
 ## Application Screenshots
 
 ### Screenshot 1
-![Plant Disease Detection Screenshot 1](./untitled.jpg)
+![Plant Disease Detection System](./Untitled.jpg)
 
 ### Screenshot 2
-![Plant Disease Detection Screenshot 2](./untitled.jpg%202.jpg)
+![Plant Disease Detection System](./Untitled.jpg2.jpg)
 
 ### Screenshot 3
-![Plant Disease Detection Screenshot 3](./untitled.jpg%203.jpg)
+![Plant Disease Detection System](./Untitled.jpg3.jpg)
